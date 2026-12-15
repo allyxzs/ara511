@@ -1,0 +1,108 @@
+{
+  "apolices": [
+    {
+      "numero": "AUTO-2026-0417",
+      "tipo": "auto",
+      "seguradora": "Seguradora Horizonte (fictícia)",
+      "bem_segurado": "hatch 2022, placa fictícia ABC1D23",
+      "inicio": "2026-01-11",
+      "fim": "2027-01-10",
+      "premio_anual": 3840.0,
+      "cobertura": 95000.0,
+      "franquia": 3200.0
+    },
+    {
+      "numero": "CASA-2026-0093",
+      "tipo": "residencial",
+      "seguradora": "Seguradora Horizonte (fictícia)",
+      "bem_segurado": "apartamento fictício, bairro Centro",
+      "inicio": "2025-12-29",
+      "fim": "2026-12-28",
+      "premio_anual": 612.0,
+      "cobertura": 380000.0,
+      "franquia": 900.0
+    },
+    {
+      "numero": "VIDA-2025-2210",
+      "tipo": "vida",
+      "seguradora": "Vida Serena Seguros (fictícia)",
+      "bem_segurado": "titular fictício",
+      "inicio": "2025-07-01",
+      "fim": "2027-06-30",
+      "premio_anual": 1440.0,
+      "cobertura": 300000.0,
+      "franquia": 0
+    },
+    {
+      "numero": "SAUDE-2025-0871",
+      "tipo": "saude",
+      "seguradora": "Plano Vitta (fictício)",
+      "bem_segurado": "família fictícia, 3 vidas",
+      "inicio": "2025-12-01",
+      "fim": "2026-11-30",
+      "premio_anual": 18960.0,
+      "cobertura": 500000.0,
+      "franquia": 0
+    },
+    {
+      "numero": "VIAGEM-2027-0150",
+      "tipo": "viagem",
+      "seguradora": "Vida Serena Seguros (fictícia)",
+      "bem_segurado": "viagem fictícia de fevereiro",
+      "inicio": "2027-02-01",
+      "fim": "2027-02-20",
+      "premio_anual": 210.0,
+      "cobertura": 150000.0,
+      "franquia": 0
+    },
+    {
+      "numero": "EQUIP-2026-0338",
+      "tipo": "equipamentos",
+      "seguradora": "Seguradora Horizonte (fictícia)",
+      "bem_segurado": "notebook fictício de trabalho",
+      "inicio": "2026-03-16",
+      "fim": "2027-03-15",
+      "premio_anual": 540.0,
+      "cobertura": 12000.0,
+      "franquia": 600.0
+    }
+  ],
+  "sinistros": [
+    {
+      "protocolo": "SIN-2026-118",
+      "apolice": "AUTO-2026-0417",
+      "data": "2026-11-02",
+      "evento": "colisão leve fictícia",
+      "status": "em_analise",
+      "valor_pleiteado": 4850.0,
+      "valor_pago": 0
+    },
+    {
+      "protocolo": "SIN-2026-072",
+      "apolice": "CASA-2026-0093",
+      "data": "2026-08-19",
+      "evento": "vazamento fictício na cozinha",
+      "status": "pago",
+      "valor_pleiteado": 2600.0,
+      "valor_pago": 2300.0
+    },
+    {
+      "protocolo": "SIN-2026-131",
+      "apolice": "AUTO-2026-0417",
+      "data": "2026-12-01",
+      "evento": "vidro fictício trincado",
+      "status": "aprovado",
+      "valor_pleiteado": 780.0,
+      "valor_pago": 0
+    },
+    {
+      "protocolo": "SIN-2026-045",
+      "apolice": "SAUDE-2025-0871",
+      "data": "2026-05-27",
+      "evento": "reembolso fictício de exame",
+      "status": "negado",
+      "valor_pleiteado": 420.0,
+      "valor_pago": 0
+    }
+  ]
+}
