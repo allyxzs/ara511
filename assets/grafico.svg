@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="344" viewBox="0 0 760 344">
+<rect width="760" height="344" fill="#f4ecd8"/>
+<text x="36" y="44" font-family="Georgia, serif" font-size="24" fill="#22304a">ARA 511 — cobertura vigente por tipo</text>
+<text x="36" y="70" font-family="Georgia, serif" font-size="14" fill="#6b5a3e">demo fictícia · referência 2026-12-15 · só apólices dentro da vigência</text>
+<text x="36" y="116" font-family="Georgia, serif" font-size="16" fill="#22304a">residencial</text>
+<rect x="170" y="96" width="430" height="26" fill="#2e5e4e"/>
+<text x="612" y="115" font-family="Georgia, serif" font-size="15" fill="#22304a">R$ 380.000,00</text>
+<text x="36" y="172" font-family="Georgia, serif" font-size="16" fill="#22304a">vida</text>
+<rect x="170" y="152" width="339" height="26" fill="#22304a"/>
+<text x="521" y="171" font-family="Georgia, serif" font-size="15" fill="#22304a">R$ 300.000,00</text>
+<text x="36" y="228" font-family="Georgia, serif" font-size="16" fill="#22304a">auto</text>
+<rect x="170" y="208" width="108" height="26" fill="#a33b2e"/>
+<text x="290" y="227" font-family="Georgia, serif" font-size="15" fill="#22304a">R$ 95.000,00</text>
+<text x="36" y="284" font-family="Georgia, serif" font-size="16" fill="#22304a">equipamentos</text>
+<rect x="170" y="264" width="14" height="26" fill="#b07d2b"/>
+<text x="196" y="283" font-family="Georgia, serif" font-size="15" fill="#22304a">R$ 12.000,00</text>
+<text x="36" y="326" font-family="Georgia, serif" font-size="12" fill="#6b5a3e">organização de papéis — não recomenda seguro nem interpreta cobertura</text>
+</svg>

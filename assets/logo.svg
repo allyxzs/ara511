@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect width="240" height="240" rx="28" fill="#4a3a28"/>
+  <!-- divisórias da pasta sanfonada -->
+  <rect x="42" y="52" width="44" height="34" rx="8" fill="#cfa96e" stroke="#6e4f2a" stroke-width="3"/>
+  <rect x="92" y="42" width="44" height="44" rx="8" fill="#f8f1dc" stroke="#6e4f2a" stroke-width="3"/>
+  <rect x="142" y="52" width="44" height="34" rx="8" fill="#c29a5c" stroke="#6e4f2a" stroke-width="3"/>
+  <!-- corpo da pasta -->
+  <rect x="34" y="80" width="172" height="118" rx="10" fill="#b98d57" stroke="#6e4f2a" stroke-width="4"/>
+  <!-- sanfonas laterais -->
+  <path d="M46 84 L54 196 M58 84 L66 196" stroke="#8a6238" stroke-width="5"/>
+  <path d="M194 84 L186 196 M182 84 L174 196" stroke="#8a6238" stroke-width="5"/>
+  <!-- folha da apólice -->
+  <rect x="76" y="96" width="88" height="86" fill="#f8f1dc" stroke="#cbb98d" stroke-width="2"/>
+  <path d="M86 116 H154 M86 132 H154 M86 148 H132" stroke="#22304a" stroke-width="4" stroke-linecap="round"/>
+  <!-- selo carimbado -->
+  <g transform="rotate(-10 150 168)">
+    <rect x="104" y="152" width="92" height="32" rx="6" fill="none" stroke="#a33b2e" stroke-width="4"/>
+    <text x="150" y="175" text-anchor="middle" font-family="Georgia, serif" font-size="17" font-weight="bold" letter-spacing="2" fill="#a33b2e">511</text>
+  </g>
+</svg>
